@@ -13,6 +13,116 @@
    ]
   },
   {
+   "title": "Prizes of 2025",
+   "lists": [
+    "booker-2025",
+    "womens-prize-2025",
+    "international-booker-2025",
+    "pulitzer-fiction-2025",
+    "hugo-novel-2025",
+    "nebula-novel-2025"
+   ]
+  },
+  {
+   "title": "Prizes of 2024",
+   "lists": [
+    "booker-2024",
+    "womens-prize-2024",
+    "international-booker-2024",
+    "pulitzer-fiction-2024",
+    "hugo-novel-2024",
+    "nebula-novel-2024"
+   ]
+  },
+  {
+   "title": "Prizes of 2023",
+   "lists": [
+    "booker-2023",
+    "womens-prize-2023",
+    "international-booker-2023",
+    "pulitzer-fiction-2023",
+    "hugo-novel-2023",
+    "nebula-novel-2023"
+   ]
+  },
+  {
+   "title": "Prizes of 2022",
+   "lists": [
+    "booker-2022",
+    "womens-prize-2022",
+    "international-booker-2022",
+    "pulitzer-fiction-2022",
+    "hugo-novel-2022",
+    "nebula-novel-2022"
+   ]
+  },
+  {
+   "title": "Prizes of 2021",
+   "lists": [
+    "booker-2021",
+    "womens-prize-2021",
+    "international-booker-2021",
+    "pulitzer-fiction-2021",
+    "hugo-novel-2021",
+    "nebula-novel-2021"
+   ]
+  },
+  {
+   "title": "Prizes of 2020",
+   "lists": [
+    "booker-2020",
+    "womens-prize-2020",
+    "international-booker-2020",
+    "pulitzer-fiction-2020",
+    "hugo-novel-2020",
+    "nebula-novel-2020"
+   ]
+  },
+  {
+   "title": "Prizes of 2019",
+   "lists": [
+    "booker-2019",
+    "womens-prize-2019",
+    "international-booker-2019",
+    "pulitzer-fiction-2019",
+    "hugo-novel-2019",
+    "nebula-novel-2019"
+   ]
+  },
+  {
+   "title": "Prizes of 2018",
+   "lists": [
+    "booker-2018",
+    "womens-prize-2018",
+    "international-booker-2018",
+    "pulitzer-fiction-2018",
+    "hugo-novel-2018",
+    "nebula-novel-2018"
+   ]
+  },
+  {
+   "title": "Prizes of 2017",
+   "lists": [
+    "booker-2017",
+    "womens-prize-2017",
+    "international-booker-2017",
+    "pulitzer-fiction-2017",
+    "hugo-novel-2017",
+    "nebula-novel-2017"
+   ]
+  },
+  {
+   "title": "Prizes of 2016",
+   "lists": [
+    "booker-2016",
+    "womens-prize-2016",
+    "international-booker-2016",
+    "pulitzer-fiction-2016",
+    "hugo-novel-2016",
+    "nebula-novel-2016"
+   ]
+  },
+  {
    "title": "Where to start",
    "lists": [
     "jane-austen",
@@ -420,6 +530,2509 @@
      "author": "William Gibson",
      "pages": 317,
      "coverID": 283860
+    }
+   ]
+  },
+  {
+   "id": "booker-2025",
+   "name": "Booker Prize",
+   "detail": "2025 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Flesh",
+     "author": "David Szalay",
+     "winner": true,
+     "pages": 368,
+     "coverID": 15110590
+    },
+    {
+     "title": "Audition",
+     "author": "Katie Kitamura",
+     "pages": 208,
+     "coverID": 15110596
+    },
+    {
+     "title": "Flashlight",
+     "author": "Susan Choi",
+     "pages": 464,
+     "coverID": 15111652
+    },
+    {
+     "title": "The Land in Winter",
+     "author": "Andrew Miller",
+     "pages": 373,
+     "coverID": 15110594
+    },
+    {
+     "title": "The Loneliness of Sonia and Sunny",
+     "author": "Kiran Desai",
+     "pages": 784,
+     "coverID": 15110599
+    },
+    {
+     "title": "The Rest of Our Lives",
+     "author": "Benjamin Markovits",
+     "pages": 300
+    }
+   ]
+  },
+  {
+   "id": "womens-prize-2025",
+   "name": "Women’s Prize",
+   "detail": "2025 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Safekeep",
+     "author": "Yael van der Wouden",
+     "winner": true,
+     "pages": 272,
+     "coverID": 14631041
+    },
+    {
+     "title": "Good Girl",
+     "author": "Aria Aber",
+     "pages": 368
+    },
+    {
+     "title": "All Fours",
+     "author": "Miranda July",
+     "pages": 400,
+     "coverID": 14610346
+    },
+    {
+     "title": "The Persians",
+     "author": "Sanam Mahloudji",
+     "pages": 384,
+     "coverID": 15195982
+    },
+    {
+     "title": "Tell Me Everything",
+     "author": "Elizabeth Strout",
+     "pages": 500,
+     "coverID": 14812234
+    },
+    {
+     "title": "Fundamentally",
+     "author": "Nussaibah Younis",
+     "pages": 352,
+     "coverID": 15195855
+    }
+   ]
+  },
+  {
+   "id": "international-booker-2025",
+   "name": "International Booker",
+   "detail": "2025 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Heart Lamp",
+     "author": "Banu Mushtaq",
+     "winner": true,
+     "pages": 192,
+     "coverID": 15179945
+    },
+    {
+     "title": "On the Calculation of Volume I",
+     "author": "Solvej Balle",
+     "pages": 170,
+     "coverID": 15147897
+    },
+    {
+     "title": "Small Boat",
+     "author": "Vincent Delecroix",
+     "pages": 300,
+     "coverID": 14853778
+    },
+    {
+     "title": "Under the Eye of the Big Bird",
+     "author": "Hiromi Kawakami",
+     "pages": 314,
+     "coverID": 14855183
+    },
+    {
+     "title": "Perfection",
+     "author": "Vincenzo Latronico",
+     "pages": 136,
+     "coverID": 14671208
+    },
+    {
+     "title": "A Leopard-Skin Hat",
+     "author": "Anne Serre",
+     "pages": 137,
+     "coverID": 14406830
+    }
+   ]
+  },
+  {
+   "id": "pulitzer-fiction-2025",
+   "name": "Pulitzer Prize",
+   "detail": "2025 Fiction",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "James",
+     "author": "Percival Everett",
+     "winner": true,
+     "pages": 320,
+     "coverID": 15094964
+    },
+    {
+     "title": "Headshot",
+     "author": "Rita Bullwinkel",
+     "pages": 224,
+     "coverID": 14853363
+    },
+    {
+     "title": "Mice 1961",
+     "author": "Stacey Levine",
+     "pages": 300
+    },
+    {
+     "title": "The Unicorn Woman",
+     "author": "Gayl Jones",
+     "pages": 300
+    }
+   ]
+  },
+  {
+   "id": "hugo-novel-2025",
+   "name": "Hugo Award",
+   "detail": "2025 Best Novel",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Tainted Cup",
+     "author": "Robert Jackson Bennett",
+     "winner": true,
+     "pages": 408,
+     "coverID": 15779142
+    },
+    {
+     "title": "Alien Clay",
+     "author": "Adrian Tchaikovsky",
+     "pages": 358,
+     "coverID": 15237914
+    },
+    {
+     "title": "The Ministry of Time",
+     "author": "Kaliane Bradley",
+     "pages": 376,
+     "coverID": 14621125
+    },
+    {
+     "title": "Service Model",
+     "author": "Adrian Tchaikovsky",
+     "pages": 373,
+     "coverID": 15098528
+    },
+    {
+     "title": "Someone You Can Build a Nest In",
+     "author": "John Wiswell",
+     "pages": 316,
+     "coverID": 15137468
+    },
+    {
+     "title": "A Sorceress Comes to Call",
+     "author": "T. Kingfisher",
+     "pages": 352,
+     "coverID": 15778692
+    }
+   ]
+  },
+  {
+   "id": "nebula-novel-2025",
+   "name": "Nebula Award",
+   "detail": "2025 novels",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Someone You Can Build a Nest In",
+     "author": "John Wiswell",
+     "winner": true,
+     "pages": 316,
+     "coverID": 15137468
+    },
+    {
+     "title": "Sleeping Worlds Have No Memory",
+     "author": "Yaroslav Barsukov",
+     "pages": 350
+    },
+    {
+     "title": "Rakesfall",
+     "author": "Vajra Chandrasekera",
+     "pages": 400,
+     "coverID": 15212956
+    },
+    {
+     "title": "Asunder",
+     "author": "Kerstin Hall",
+     "pages": 300,
+     "coverID": 14815090
+    },
+    {
+     "title": "The Book of Love",
+     "author": "Kelly Link",
+     "pages": 300,
+     "coverID": 14577503
+    },
+    {
+     "title": "A Sorceress Comes to Call",
+     "author": "T. Kingfisher",
+     "pages": 352,
+     "coverID": 15778692
+    }
+   ]
+  },
+  {
+   "id": "booker-2024",
+   "name": "Booker Prize",
+   "detail": "2024 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Orbital",
+     "author": "Samantha Harvey",
+     "winner": true,
+     "pages": 144,
+     "coverID": 14541972
+    },
+    {
+     "title": "Creation Lake",
+     "author": "Rachel Kushner",
+     "pages": 416,
+     "coverID": 14810883
+    },
+    {
+     "title": "Held",
+     "author": "Anne Michaels",
+     "pages": 220,
+     "coverID": 14567576
+    },
+    {
+     "title": "James",
+     "author": "Percival Everett",
+     "pages": 320,
+     "coverID": 15094964
+    },
+    {
+     "title": "Stone Yard Devotional",
+     "author": "Charlotte Wood",
+     "pages": 320,
+     "coverID": 14715815
+    },
+    {
+     "title": "The Safekeep",
+     "author": "Yael van der Wouden",
+     "pages": 272,
+     "coverID": 14631041
+    }
+   ]
+  },
+  {
+   "id": "womens-prize-2024",
+   "name": "Women’s Prize",
+   "detail": "2024 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Brotherless Night",
+     "author": "V. V. Ganeshananthan",
+     "winner": true,
+     "pages": 320,
+     "coverID": 14824259
+    },
+    {
+     "title": "The Wren, The Wren",
+     "author": "Anne Enright",
+     "pages": 278,
+     "coverID": 14564746
+    },
+    {
+     "title": "Restless Dolly Maunder",
+     "author": "Kate Grenville",
+     "pages": 300,
+     "coverID": 14554219
+    },
+    {
+     "title": "Enter Ghost",
+     "author": "Isabella Hammad",
+     "pages": 300,
+     "coverID": 13195951
+    },
+    {
+     "title": "Soldier Sailor",
+     "author": "Claire Kilroy",
+     "pages": 300
+    },
+    {
+     "title": "River East, River West",
+     "author": "Aube Rey Lescure",
+     "pages": 300
+    }
+   ]
+  },
+  {
+   "id": "international-booker-2024",
+   "name": "International Booker",
+   "detail": "2024 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Kairos",
+     "author": "Jenny Erpenbeck",
+     "winner": true,
+     "pages": 358,
+     "coverID": 13913814
+    },
+    {
+     "title": "Not a River",
+     "author": "Selva Almada",
+     "pages": 144,
+     "coverID": 12370310
+    },
+    {
+     "title": "Mater 2-10",
+     "author": "Hwang Sok-yong",
+     "pages": 491,
+     "coverID": 14737733
+    },
+    {
+     "title": "The Details",
+     "author": "Ia Genberg",
+     "pages": 156,
+     "coverID": 13181004
+    },
+    {
+     "title": "What I’d Rather Not Think About",
+     "author": "Jente Posthuma",
+     "pages": 228,
+     "coverID": 14131739
+    },
+    {
+     "title": "Crooked Plow",
+     "author": "Itamar Vieira Junior",
+     "pages": 280,
+     "coverID": 12369648
+    }
+   ]
+  },
+  {
+   "id": "pulitzer-fiction-2024",
+   "name": "Pulitzer Prize",
+   "detail": "2024 Fiction",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Night Watch",
+     "author": "Jayne Anne Phillips",
+     "winner": true,
+     "pages": 304,
+     "coverID": 14662363
+    },
+    {
+     "title": "Same Bed Different Dreams",
+     "author": "Ed Park",
+     "pages": 544,
+     "coverID": 13709212
+    },
+    {
+     "title": "Wednesday’s Child",
+     "author": "Yiyun Li",
+     "pages": 300,
+     "coverID": 14416129
+    }
+   ]
+  },
+  {
+   "id": "hugo-novel-2024",
+   "name": "Hugo Award",
+   "detail": "2024 Best Novel",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Some Desperate Glory",
+     "author": "Emily Tesh",
+     "winner": true,
+     "pages": 448,
+     "coverID": 13462488
+    },
+    {
+     "title": "The Adventures of Amina al-Sirafi",
+     "author": "Shannon Chakraborty",
+     "pages": 492,
+     "coverID": 13236045
+    },
+    {
+     "title": "The Saint of Bright Doors",
+     "author": "Vajra Chandrasekera",
+     "pages": 429,
+     "coverID": 15137432
+    },
+    {
+     "title": "Starter Villain",
+     "author": "John Scalzi",
+     "pages": 272,
+     "coverID": 13472546
+    },
+    {
+     "title": "Translation State",
+     "author": "Ann Leckie",
+     "pages": 300,
+     "coverID": 13240199
+    },
+    {
+     "title": "Witch King",
+     "author": "Martha Wells",
+     "pages": 389,
+     "coverID": 13773363
+    }
+   ]
+  },
+  {
+   "id": "nebula-novel-2024",
+   "name": "Nebula Award",
+   "detail": "2024 novels",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Saint of Bright Doors",
+     "author": "Vajra Chandrasekera",
+     "winner": true,
+     "pages": 429,
+     "coverID": 15137432
+    },
+    {
+     "title": "Translation State",
+     "author": "Ann Leckie",
+     "pages": 300,
+     "coverID": 13240199
+    },
+    {
+     "title": "The Water Outlaws",
+     "author": "S. L. Huang",
+     "pages": 576,
+     "coverID": 13240190
+    },
+    {
+     "title": "The Terraformers",
+     "author": "Annalee Newitz",
+     "pages": 368,
+     "coverID": 13239812
+    },
+    {
+     "title": "Shigidi and the Brass Head of Obalufon",
+     "author": "Wole Talabi",
+     "pages": 320,
+     "coverID": 14401457
+    },
+    {
+     "title": "Witch King",
+     "author": "Martha Wells",
+     "pages": 389,
+     "coverID": 13773363
+    }
+   ]
+  },
+  {
+   "id": "booker-2023",
+   "name": "Booker Prize",
+   "detail": "2023 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Prophet Song",
+     "author": "Paul Lynch",
+     "winner": true,
+     "pages": 259,
+     "coverID": 14814200
+    },
+    {
+     "title": "Study for Obedience",
+     "author": "Sarah Bernstein",
+     "pages": 144
+    },
+    {
+     "title": "If I Survive You",
+     "author": "Jonathan Escoffery",
+     "pages": 272,
+     "coverID": 12922548
+    },
+    {
+     "title": "This Other Eden",
+     "author": "Paul Harding",
+     "pages": 226,
+     "coverID": 13193452
+    },
+    {
+     "title": "Western Lane",
+     "author": "Chetna Maroo",
+     "pages": 160,
+     "coverID": 14771234
+    },
+    {
+     "title": "The Bee Sting",
+     "author": "Paul Murray",
+     "pages": 645,
+     "coverID": 14406691
+    }
+   ]
+  },
+  {
+   "id": "womens-prize-2023",
+   "name": "Women’s Prize",
+   "detail": "2023 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Demon Copperhead",
+     "author": "Barbara Kingsolver",
+     "winner": true,
+     "pages": 560,
+     "coverID": 13141227
+    },
+    {
+     "title": "Fire Rush",
+     "author": "Jacqueline Crooks",
+     "pages": 352,
+     "coverID": 13525868
+    },
+    {
+     "title": "Trespasses",
+     "author": "Louise Kennedy",
+     "pages": 320,
+     "coverID": 13445088
+    },
+    {
+     "title": "Black Butterflies",
+     "author": "Priscilla Morris",
+     "pages": 272,
+     "coverID": 14738262
+    },
+    {
+     "title": "The Marriage Portrait",
+     "author": "Maggie O’Farrell",
+     "pages": 352,
+     "coverID": 12941223
+    },
+    {
+     "title": "Pod",
+     "author": "Laline Paull",
+     "pages": 272,
+     "coverID": 13552026
+    }
+   ]
+  },
+  {
+   "id": "international-booker-2023",
+   "name": "International Booker",
+   "detail": "2023 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Time Shelter",
+     "author": "Georgi Gospodinov",
+     "winner": true,
+     "pages": 304,
+     "coverID": 15505598
+    },
+    {
+     "title": "Boulder",
+     "author": "Eva Baltasar",
+     "pages": 137,
+     "coverID": 10313546
+    },
+    {
+     "title": "Whale",
+     "author": "Cheon Myeong-kwan",
+     "pages": 372,
+     "coverID": 14017741
+    },
+    {
+     "title": "The Gospel According to the New World",
+     "author": "Maryse Condé",
+     "pages": 278,
+     "coverID": 14178603
+    },
+    {
+     "title": "Standing Heavy",
+     "author": "GauZ’",
+     "pages": 252,
+     "coverID": 13456766
+    },
+    {
+     "title": "Still Born",
+     "author": "Guadalupe Nettel",
+     "pages": 220,
+     "coverID": 10488499
+    }
+   ]
+  },
+  {
+   "id": "pulitzer-fiction-2023",
+   "name": "Pulitzer Prize",
+   "detail": "2023 Fiction",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Demon Copperhead",
+     "author": "Barbara Kingsolver",
+     "winner": true,
+     "pages": 560,
+     "coverID": 13141227
+    },
+    {
+     "title": "Trust",
+     "author": "Hernan Diaz",
+     "winner": true,
+     "pages": 416,
+     "coverID": 12742248
+    },
+    {
+     "title": "The Immortal King Rao",
+     "author": "Vauhini Vara",
+     "pages": 384,
+     "coverID": 13196074
+    }
+   ]
+  },
+  {
+   "id": "hugo-novel-2023",
+   "name": "Hugo Award",
+   "detail": "2023 Best Novel",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Nettle & Bone",
+     "author": "T. Kingfisher",
+     "winner": true,
+     "pages": 320,
+     "coverID": 11135584
+    },
+    {
+     "title": "The Daughter of Doctor Moreau",
+     "author": "Silvia Moreno-Garcia",
+     "pages": 336,
+     "coverID": 12861583
+    },
+    {
+     "title": "The Kaiju Preservation Society",
+     "author": "John Scalzi",
+     "pages": 296,
+     "coverID": 10859555
+    },
+    {
+     "title": "Legends & Lattes",
+     "author": "Travis Baldree",
+     "pages": 316,
+     "coverID": 13028635
+    },
+    {
+     "title": "Nona the Ninth",
+     "author": "Tamsyn Muir",
+     "pages": 480,
+     "coverID": 14567050
+    },
+    {
+     "title": "The Spare Man",
+     "author": "Mary Robinette Kowal",
+     "pages": 384,
+     "coverID": 13257893
+    }
+   ]
+  },
+  {
+   "id": "nebula-novel-2023",
+   "name": "Nebula Award",
+   "detail": "2023 novels",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Babel",
+     "author": "R. F. Kuang",
+     "winner": true,
+     "pages": 577,
+     "coverID": 12468631
+    },
+    {
+     "title": "Legends & Lattes",
+     "author": "Travis Baldree",
+     "pages": 316,
+     "coverID": 13028635
+    },
+    {
+     "title": "Spear",
+     "author": "Nicola Griffith",
+     "pages": 192,
+     "coverID": 11943755
+    },
+    {
+     "title": "Nona the Ninth",
+     "author": "Tamsyn Muir",
+     "pages": 480,
+     "coverID": 14567050
+    },
+    {
+     "title": "The Mountain in the Sea",
+     "author": "Ray Nayler",
+     "pages": 464,
+     "coverID": 14642507
+    },
+    {
+     "title": "Nettle & Bone",
+     "author": "T. Kingfisher",
+     "pages": 320,
+     "coverID": 11135584
+    }
+   ]
+  },
+  {
+   "id": "booker-2022",
+   "name": "Booker Prize",
+   "detail": "2022 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Seven Moons of Maali Almeida",
+     "author": "Shehan Karunatilaka",
+     "winner": true,
+     "pages": 400,
+     "coverID": 13822859
+    },
+    {
+     "title": "Glory",
+     "author": "NoViolet Bulawayo",
+     "pages": 416,
+     "coverID": 12671187
+    },
+    {
+     "title": "The Trees",
+     "author": "Percival Everett",
+     "pages": 320,
+     "coverID": 15094964
+    },
+    {
+     "title": "Treacle Walker",
+     "author": "Alan Garner",
+     "pages": 160,
+     "coverID": 12426163
+    },
+    {
+     "title": "Small Things Like These",
+     "author": "Claire Keegan",
+     "pages": 112,
+     "coverID": 10507091
+    },
+    {
+     "title": "Oh William!",
+     "author": "Elizabeth Strout",
+     "pages": 256,
+     "coverID": 11151231
+    }
+   ]
+  },
+  {
+   "id": "womens-prize-2022",
+   "name": "Women’s Prize",
+   "detail": "2022 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Book of Form and Emptiness",
+     "author": "Ruth Ozeki",
+     "winner": true,
+     "pages": 560,
+     "coverID": 10633373
+    },
+    {
+     "title": "The Bread the Devil Knead",
+     "author": "Lisa Allen-Agostini",
+     "pages": 300
+    },
+    {
+     "title": "The Sentence",
+     "author": "Louise Erdrich",
+     "pages": 400,
+     "coverID": 10657769
+    },
+    {
+     "title": "Sorrow and Bliss",
+     "author": "Meg Mason",
+     "pages": 296,
+     "coverID": 10658763
+    },
+    {
+     "title": "Great Circle",
+     "author": "Maggie Shipstead",
+     "pages": 608,
+     "coverID": 10544125
+    },
+    {
+     "title": "The Island of Missing Trees",
+     "author": "Elif Shafak",
+     "pages": 368,
+     "coverID": 11570235
+    }
+   ]
+  },
+  {
+   "id": "international-booker-2022",
+   "name": "International Booker",
+   "detail": "2022 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Tomb of Sand",
+     "author": "Geetanjali Shree",
+     "winner": true,
+     "pages": 604,
+     "coverID": 12717343
+    },
+    {
+     "title": "Cursed Bunny",
+     "author": "Bora Chung",
+     "pages": 248,
+     "coverID": 11150775
+    },
+    {
+     "title": "A New Name: Septology VI–VII",
+     "author": "Jon Fosse",
+     "pages": 300
+    },
+    {
+     "title": "Heaven",
+     "author": "Mieko Kawakami",
+     "pages": 217,
+     "coverID": 10866573
+    },
+    {
+     "title": "Elena Knows",
+     "author": "Claudia Piñeiro",
+     "pages": 173,
+     "coverID": 11555474
+    },
+    {
+     "title": "The Books of Jacob",
+     "author": "Olga Tokarczuk",
+     "pages": 1002,
+     "coverID": 8979140
+    }
+   ]
+  },
+  {
+   "id": "pulitzer-fiction-2022",
+   "name": "Pulitzer Prize",
+   "detail": "2022 Fiction",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Netanyahus",
+     "author": "Joshua Cohen",
+     "winner": true,
+     "pages": 242,
+     "coverID": 10872251
+    },
+    {
+     "title": "Monkey Boy",
+     "author": "Francisco Goldman",
+     "pages": 336,
+     "coverID": 10829901
+    },
+    {
+     "title": "Palmares",
+     "author": "Gayl Jones",
+     "pages": 503,
+     "coverID": 12028618
+    }
+   ]
+  },
+  {
+   "id": "hugo-novel-2022",
+   "name": "Hugo Award",
+   "detail": "2022 Best Novel",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "A Desolation Called Peace",
+     "author": "Arkady Martine",
+     "winner": true,
+     "pages": 496,
+     "coverID": 10718806
+    },
+    {
+     "title": "The Galaxy, and the Ground Within",
+     "author": "Becky Chambers",
+     "pages": 368,
+     "coverID": 10672244
+    },
+    {
+     "title": "Light from Uncommon Stars",
+     "author": "Ryka Aoki",
+     "pages": 384,
+     "coverID": 11950190
+    },
+    {
+     "title": "A Master of Djinn",
+     "author": "P. Djèlí Clark",
+     "pages": 448,
+     "coverID": 10457293
+    },
+    {
+     "title": "Project Hail Mary",
+     "author": "Andy Weir",
+     "pages": 496,
+     "coverID": 11200092
+    },
+    {
+     "title": "She Who Became the Sun",
+     "author": "Shelley Parker-Chan",
+     "pages": 416,
+     "coverID": 10609174
+    }
+   ]
+  },
+  {
+   "id": "nebula-novel-2022",
+   "name": "Nebula Award",
+   "detail": "2022 novels",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "A Master of Djinn",
+     "author": "P. Djèlí Clark",
+     "winner": true,
+     "pages": 448,
+     "coverID": 10457293
+    },
+    {
+     "title": "The Unbroken",
+     "author": "C. L. Clark",
+     "pages": 486,
+     "coverID": 10670135
+    },
+    {
+     "title": "Machinehood",
+     "author": "S. B. Divya",
+     "pages": 416,
+     "coverID": 10718862
+    },
+    {
+     "title": "A Desolation Called Peace",
+     "author": "Arkady Martine",
+     "pages": 496,
+     "coverID": 10718806
+    },
+    {
+     "title": "Plague Birds",
+     "author": "Jason Sanford",
+     "pages": 286,
+     "coverID": 12039250
+    }
+   ]
+  },
+  {
+   "id": "booker-2021",
+   "name": "Booker Prize",
+   "detail": "2021 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Promise",
+     "author": "Damon Galgut",
+     "winner": true,
+     "pages": 278,
+     "coverID": 10829050
+    },
+    {
+     "title": "A Passage North",
+     "author": "Anuk Arudpragasam",
+     "pages": 304,
+     "coverID": 10530918
+    },
+    {
+     "title": "No One Is Talking About This",
+     "author": "Patricia Lockwood",
+     "pages": 224,
+     "coverID": 10290093
+    },
+    {
+     "title": "The Fortune Men",
+     "author": "Nadifa Mohamed",
+     "pages": 408,
+     "coverID": 11678953
+    },
+    {
+     "title": "Bewilderment",
+     "author": "Richard Powers",
+     "pages": 304,
+     "coverID": 11973940
+    },
+    {
+     "title": "Great Circle",
+     "author": "Maggie Shipstead",
+     "pages": 608,
+     "coverID": 10544125
+    }
+   ]
+  },
+  {
+   "id": "womens-prize-2021",
+   "name": "Women’s Prize",
+   "detail": "2021 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Piranesi",
+     "author": "Susanna Clarke",
+     "winner": true,
+     "pages": 272,
+     "coverID": 10226290
+    },
+    {
+     "title": "The Vanishing Half",
+     "author": "Brit Bennett",
+     "pages": 376,
+     "coverID": 10095692
+    },
+    {
+     "title": "Unsettled Ground",
+     "author": "Claire Fuller",
+     "pages": 304,
+     "coverID": 10833864
+    },
+    {
+     "title": "Transcendent Kingdom",
+     "author": "Yaa Gyasi",
+     "pages": 304,
+     "coverID": 10401376
+    },
+    {
+     "title": "How the One-Armed Sister Sweeps Her House",
+     "author": "Cherie Jones",
+     "pages": 240,
+     "coverID": 10643644
+    },
+    {
+     "title": "No One Is Talking About This",
+     "author": "Patricia Lockwood",
+     "pages": 224,
+     "coverID": 10290093
+    }
+   ]
+  },
+  {
+   "id": "international-booker-2021",
+   "name": "International Booker",
+   "detail": "2021 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "At Night All Blood Is Black",
+     "author": "David Diop",
+     "winner": true,
+     "pages": 160,
+     "coverID": 10112533
+    },
+    {
+     "title": "The Dangers of Smoking in Bed",
+     "author": "Mariana Enríquez",
+     "pages": 206,
+     "coverID": 7911198
+    },
+    {
+     "title": "When We Cease to Understand the World",
+     "author": "Benjamín Labatut",
+     "pages": 191,
+     "coverID": 11416803
+    },
+    {
+     "title": "The Employees",
+     "author": "Olga Ravn",
+     "pages": 136,
+     "coverID": 12294759
+    },
+    {
+     "title": "In Memory of Memory",
+     "author": "Maria Stepanova",
+     "pages": 409,
+     "coverID": 15564397
+    },
+    {
+     "title": "The War of the Poor",
+     "author": "Éric Vuillard",
+     "pages": 90,
+     "coverID": 10306776
+    }
+   ]
+  },
+  {
+   "id": "pulitzer-fiction-2021",
+   "name": "Pulitzer Prize",
+   "detail": "2021 Fiction",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Night Watchman",
+     "author": "Louise Erdrich",
+     "winner": true,
+     "pages": 464,
+     "coverID": 9286141
+    },
+    {
+     "title": "A Registry of My Passage Upon the Earth",
+     "author": "Daniel Mason",
+     "pages": 240,
+     "coverID": 10122967
+    },
+    {
+     "title": "Telephone",
+     "author": "Percival Everett",
+     "pages": 224,
+     "coverID": 10281988
+    }
+   ]
+  },
+  {
+   "id": "hugo-novel-2021",
+   "name": "Hugo Award",
+   "detail": "2021 Best Novel",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Network Effect",
+     "author": "Martha Wells",
+     "winner": true,
+     "pages": 333,
+     "coverID": 9426689
+    },
+    {
+     "title": "Black Sun",
+     "author": "Rebecca Roanhorse",
+     "pages": 464,
+     "coverID": 10183208
+    },
+    {
+     "title": "The City We Became",
+     "author": "N. K. Jemisin",
+     "pages": 436,
+     "coverID": 9314940
+    },
+    {
+     "title": "Harrow the Ninth",
+     "author": "Tamsyn Muir",
+     "pages": 512,
+     "coverID": 9406886
+    },
+    {
+     "title": "Piranesi",
+     "author": "Susanna Clarke",
+     "pages": 272,
+     "coverID": 10226290
+    },
+    {
+     "title": "The Relentless Moon",
+     "author": "Mary Robinette Kowal",
+     "pages": 544,
+     "coverID": 10208754
+    }
+   ]
+  },
+  {
+   "id": "nebula-novel-2021",
+   "name": "Nebula Award",
+   "detail": "2021 novels",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Network Effect",
+     "author": "Martha Wells",
+     "winner": true,
+     "pages": 333,
+     "coverID": 9426689
+    },
+    {
+     "title": "Piranesi",
+     "author": "Susanna Clarke",
+     "pages": 272,
+     "coverID": 10226290
+    },
+    {
+     "title": "The City We Became",
+     "author": "N. K. Jemisin",
+     "pages": 436,
+     "coverID": 9314940
+    },
+    {
+     "title": "Mexican Gothic",
+     "author": "Silvia Moreno-Garcia",
+     "pages": 352,
+     "coverID": 10239163
+    },
+    {
+     "title": "The Midnight Bargain",
+     "author": "C. L. Polk",
+     "pages": 384,
+     "coverID": 10511277
+    },
+    {
+     "title": "Black Sun",
+     "author": "Rebecca Roanhorse",
+     "pages": 464,
+     "coverID": 10183208
+    }
+   ]
+  },
+  {
+   "id": "booker-2020",
+   "name": "Booker Prize",
+   "detail": "2020 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Shuggie Bain",
+     "author": "Douglas Stuart",
+     "winner": true,
+     "pages": 538,
+     "coverID": 9271540
+    },
+    {
+     "title": "The New Wilderness",
+     "author": "Diane Cook",
+     "pages": 209,
+     "coverID": 10097146
+    },
+    {
+     "title": "This Mournable Body",
+     "author": "Tsitsi Dangarembga",
+     "pages": 340,
+     "coverID": 11199644
+    },
+    {
+     "title": "Burnt Sugar",
+     "author": "Avni Doshi",
+     "pages": 264,
+     "coverID": 11580093
+    },
+    {
+     "title": "The Shadow King",
+     "author": "Maaza Mengiste",
+     "pages": 448,
+     "coverID": 8789311
+    },
+    {
+     "title": "Real Life",
+     "author": "Brandon Taylor",
+     "pages": 336,
+     "coverID": 9280646
+    }
+   ]
+  },
+  {
+   "id": "womens-prize-2020",
+   "name": "Women’s Prize",
+   "detail": "2020 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Hamnet",
+     "author": "Maggie O’Farrell",
+     "winner": true,
+     "pages": 359,
+     "coverID": 10306590
+    },
+    {
+     "title": "Dominicana",
+     "author": "Angie Cruz",
+     "pages": 336,
+     "coverID": 9144836
+    },
+    {
+     "title": "Girl, Woman, Other",
+     "author": "Bernardine Evaristo",
+     "pages": 458,
+     "coverID": 9134982
+    },
+    {
+     "title": "A Thousand Ships",
+     "author": "Natalie Haynes",
+     "pages": 368,
+     "coverID": 10294341
+    },
+    {
+     "title": "The Mirror and the Light",
+     "author": "Hilary Mantel",
+     "pages": 864,
+     "coverID": 11540576
+    },
+    {
+     "title": "Weather",
+     "author": "Jenny Offill",
+     "pages": 224,
+     "coverID": 9268165
+    }
+   ]
+  },
+  {
+   "id": "international-booker-2020",
+   "name": "International Booker",
+   "detail": "2020 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Discomfort of Evening",
+     "author": "Marieke Lucas Rijneveld",
+     "winner": true,
+     "pages": 287,
+     "coverID": 12388042
+    },
+    {
+     "title": "The Enlightenment of the Greengage Tree",
+     "author": "Shokoofeh Azar",
+     "pages": 272,
+     "coverID": 10231120
+    },
+    {
+     "title": "The Adventures of China Iron",
+     "author": "Gabriela Cabezón Cámara",
+     "pages": 188,
+     "coverID": 10179311
+    },
+    {
+     "title": "Tyll",
+     "author": "Daniel Kehlmann",
+     "pages": 352,
+     "coverID": 10158354
+    },
+    {
+     "title": "Hurricane Season",
+     "author": "Fernanda Melchor",
+     "pages": 231,
+     "coverID": 10354466
+    },
+    {
+     "title": "The Memory Police",
+     "author": "Yōko Ogawa",
+     "pages": 288,
+     "coverID": 9094101
+    }
+   ]
+  },
+  {
+   "id": "pulitzer-fiction-2020",
+   "name": "Pulitzer Prize",
+   "detail": "2020 Fiction",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Nickel Boys",
+     "author": "Colson Whitehead",
+     "winner": true,
+     "pages": 224,
+     "coverID": 8747820
+    },
+    {
+     "title": "The Topeka School",
+     "author": "Ben Lerner",
+     "pages": 304,
+     "coverID": 8909586
+    },
+    {
+     "title": "The Dutch House",
+     "author": "Ann Patchett",
+     "pages": 352,
+     "coverID": 8788823
+    }
+   ]
+  },
+  {
+   "id": "hugo-novel-2020",
+   "name": "Hugo Award",
+   "detail": "2020 Best Novel",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "A Memory Called Empire",
+     "author": "Arkady Martine",
+     "winner": true,
+     "pages": 464,
+     "coverID": 8802134
+    },
+    {
+     "title": "The City in the Middle of the Night",
+     "author": "Charlie Jane Anders",
+     "pages": 368,
+     "coverID": 10237408
+    },
+    {
+     "title": "Gideon the Ninth",
+     "author": "Tamsyn Muir",
+     "pages": 440,
+     "coverID": 10139515
+    },
+    {
+     "title": "The Light Brigade",
+     "author": "Kameron Hurley",
+     "pages": 360,
+     "coverID": 9115235
+    },
+    {
+     "title": "Middlegame",
+     "author": "Seanan McGuire",
+     "pages": 528,
+     "coverID": 8802283
+    },
+    {
+     "title": "The Ten Thousand Doors of January",
+     "author": "Alix E. Harrow",
+     "pages": 384,
+     "coverID": 8753949
+    }
+   ]
+  },
+  {
+   "id": "nebula-novel-2020",
+   "name": "Nebula Award",
+   "detail": "2020 novels",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "A Song for a New Day",
+     "author": "Sarah Pinsker",
+     "winner": true,
+     "pages": 384,
+     "coverID": 8780333
+    },
+    {
+     "title": "Marque of Caine",
+     "author": "Charles E. Gannon",
+     "pages": 600,
+     "coverID": 10161980
+    },
+    {
+     "title": "The Ten Thousand Doors of January",
+     "author": "Alix E. Harrow",
+     "pages": 384,
+     "coverID": 8753949
+    },
+    {
+     "title": "A Memory Called Empire",
+     "author": "Arkady Martine",
+     "pages": 464,
+     "coverID": 8802134
+    },
+    {
+     "title": "Gods of Jade and Shadow",
+     "author": "Silvia Moreno-Garcia",
+     "pages": 352,
+     "coverID": 8749009
+    },
+    {
+     "title": "Gideon the Ninth",
+     "author": "Tamsyn Muir",
+     "pages": 440,
+     "coverID": 10139515
+    }
+   ]
+  },
+  {
+   "id": "booker-2019",
+   "name": "Booker Prize",
+   "detail": "2019 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Girl, Woman, Other",
+     "author": "Bernardine Evaristo",
+     "winner": true,
+     "pages": 458,
+     "coverID": 9134982
+    },
+    {
+     "title": "The Testaments",
+     "author": "Margaret Atwood",
+     "winner": true,
+     "pages": 502,
+     "coverID": 12366815
+    },
+    {
+     "title": "Ducks, Newburyport",
+     "author": "Lucy Ellmann",
+     "pages": 1020,
+     "coverID": 9161879
+    },
+    {
+     "title": "An Orchestra of Minorities",
+     "author": "Chigozie Obioma",
+     "pages": 516,
+     "coverID": 9338909
+    },
+    {
+     "title": "Quichotte",
+     "author": "Salman Rushdie",
+     "pages": 416,
+     "coverID": 8775687
+    },
+    {
+     "title": "10 Minutes 38 Seconds in This Strange World",
+     "author": "Elif Shafak",
+     "pages": 320,
+     "coverID": 10095953
+    }
+   ]
+  },
+  {
+   "id": "womens-prize-2019",
+   "name": "Women’s Prize",
+   "detail": "2019 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "An American Marriage",
+     "author": "Tayari Jones",
+     "winner": true,
+     "pages": 320,
+     "coverID": 8289154
+    },
+    {
+     "title": "The Silence of the Girls",
+     "author": "Pat Barker",
+     "pages": 315,
+     "coverID": 8670439
+    },
+    {
+     "title": "My Sister, the Serial Killer",
+     "author": "Oyinkan Braithwaite",
+     "pages": 238,
+     "coverID": 10721487
+    },
+    {
+     "title": "Milkman",
+     "author": "Anna Burns",
+     "pages": 368,
+     "coverID": 13561491
+    },
+    {
+     "title": "Ordinary People",
+     "author": "Diana Evans",
+     "pages": 336,
+     "coverID": 10323553
+    },
+    {
+     "title": "Circe",
+     "author": "Madeline Miller",
+     "pages": 404,
+     "coverID": 8739376
+    }
+   ]
+  },
+  {
+   "id": "international-booker-2019",
+   "name": "International Booker",
+   "detail": "2019 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Celestial Bodies",
+     "author": "Jokha Alharthi",
+     "winner": true,
+     "pages": 256,
+     "coverID": 9189905
+    },
+    {
+     "title": "The Years",
+     "author": "Annie Ernaux",
+     "pages": 240,
+     "coverID": 968944
+    },
+    {
+     "title": "The Pine Islands",
+     "author": "Marion Poschmann",
+     "pages": 300
+    },
+    {
+     "title": "Drive Your Plow Over the Bones of the Dead",
+     "author": "Olga Tokarczuk",
+     "pages": 294,
+     "coverID": 9768059
+    },
+    {
+     "title": "The Shape of the Ruins",
+     "author": "Juan Gabriel Vásquez",
+     "pages": 580,
+     "coverID": 8803842
+    },
+    {
+     "title": "The Remainder",
+     "author": "Alia Trabucco Zerán",
+     "pages": 220,
+     "coverID": 10357206
+    }
+   ]
+  },
+  {
+   "id": "pulitzer-fiction-2019",
+   "name": "Pulitzer Prize",
+   "detail": "2019 Fiction",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Overstory",
+     "author": "Richard Powers",
+     "winner": true,
+     "pages": 531,
+     "coverID": 8758252
+    },
+    {
+     "title": "The Great Believers",
+     "author": "Rebecca Makkai",
+     "pages": 528,
+     "coverID": 8365453
+    },
+    {
+     "title": "There There",
+     "author": "Tommy Orange",
+     "pages": 308,
+     "coverID": 8312263
+    }
+   ]
+  },
+  {
+   "id": "hugo-novel-2019",
+   "name": "Hugo Award",
+   "detail": "2019 Best Novel",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Calculating Stars",
+     "author": "Mary Robinette Kowal",
+     "winner": true,
+     "pages": 432,
+     "coverID": 8290909
+    },
+    {
+     "title": "Record of a Spaceborn Few",
+     "author": "Becky Chambers",
+     "pages": 359,
+     "coverID": 8352303
+    },
+    {
+     "title": "Revenant Gun",
+     "author": "Yoon Ha Lee",
+     "pages": 427,
+     "coverID": 10521965
+    },
+    {
+     "title": "Space Opera",
+     "author": "Catherynne M. Valente",
+     "pages": 304,
+     "coverID": 8579844
+    },
+    {
+     "title": "Spinning Silver",
+     "author": "Naomi Novik",
+     "pages": 473,
+     "coverID": 8423441
+    },
+    {
+     "title": "Trail of Lightning",
+     "author": "Rebecca Roanhorse",
+     "pages": 296,
+     "coverID": 9384029
+    }
+   ]
+  },
+  {
+   "id": "nebula-novel-2019",
+   "name": "Nebula Award",
+   "detail": "2019 novels",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Calculating Stars",
+     "author": "Mary Robinette Kowal",
+     "winner": true,
+     "pages": 432,
+     "coverID": 8290909
+    },
+    {
+     "title": "Blackfish City",
+     "author": "Sam J. Miller",
+     "pages": 331,
+     "coverID": 8595548
+    },
+    {
+     "title": "The Poppy War",
+     "author": "R. F. Kuang",
+     "pages": 522,
+     "coverID": 8463552
+    },
+    {
+     "title": "Spinning Silver",
+     "author": "Naomi Novik",
+     "pages": 473,
+     "coverID": 8423441
+    },
+    {
+     "title": "Witchmark",
+     "author": "C. L. Polk",
+     "pages": 295,
+     "coverID": 9275689
+    },
+    {
+     "title": "Trail of Lightning",
+     "author": "Rebecca Roanhorse",
+     "pages": 296,
+     "coverID": 9384029
+    }
+   ]
+  },
+  {
+   "id": "booker-2018",
+   "name": "Booker Prize",
+   "detail": "2018 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Milkman",
+     "author": "Anna Burns",
+     "winner": true,
+     "pages": 368,
+     "coverID": 13561491
+    },
+    {
+     "title": "Washington Black",
+     "author": "Esi Edugyan",
+     "pages": 400,
+     "coverID": 8825098
+    },
+    {
+     "title": "Everything Under",
+     "author": "Daisy Johnson",
+     "pages": 272,
+     "coverID": 8316928
+    },
+    {
+     "title": "The Mars Room",
+     "author": "Rachel Kushner",
+     "pages": 352,
+     "coverID": 8312733
+    },
+    {
+     "title": "The Overstory",
+     "author": "Richard Powers",
+     "pages": 531,
+     "coverID": 8758252
+    },
+    {
+     "title": "The Long Take",
+     "author": "Robin Robertson",
+     "pages": 256,
+     "coverID": 8758489
+    }
+   ]
+  },
+  {
+   "id": "womens-prize-2018",
+   "name": "Women’s Prize",
+   "detail": "2018 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Home Fire",
+     "author": "Kamila Shamsie",
+     "winner": true,
+     "pages": 288,
+     "coverID": 15164839
+    },
+    {
+     "title": "The Idiot",
+     "author": "Elif Batuman",
+     "pages": 432,
+     "coverID": 8054401
+    },
+    {
+     "title": "The Mermaid and Mrs. Hancock",
+     "author": "Imogen Hermes Gowar",
+     "pages": 496,
+     "coverID": 11262783
+    },
+    {
+     "title": "Sight",
+     "author": "Jessie Greengrass",
+     "pages": 198,
+     "coverID": 10719441
+    },
+    {
+     "title": "When I Hit You",
+     "author": "Meena Kandasamy",
+     "pages": 256,
+     "coverID": 13237128
+    },
+    {
+     "title": "Sing, Unburied, Sing",
+     "author": "Jesmyn Ward",
+     "pages": 304,
+     "coverID": 8205752
+    }
+   ]
+  },
+  {
+   "id": "international-booker-2018",
+   "name": "International Booker",
+   "detail": "2018 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Flights",
+     "author": "Olga Tokarczuk",
+     "winner": true,
+     "pages": 424,
+     "coverID": 11426109
+    },
+    {
+     "title": "Vernon Subutex 1",
+     "author": "Virginie Despentes",
+     "pages": 352,
+     "coverID": 7421645
+    },
+    {
+     "title": "The White Book",
+     "author": "Han Kang",
+     "pages": 160,
+     "coverID": 10227226
+    },
+    {
+     "title": "The World Goes On",
+     "author": "László Krasznahorkai",
+     "pages": 311,
+     "coverID": 10279115
+    },
+    {
+     "title": "Like a Fading Shadow",
+     "author": "Antonio Muñoz Molina",
+     "pages": 480,
+     "coverID": 7316267
+    },
+    {
+     "title": "Frankenstein in Baghdad",
+     "author": "Ahmed Saadawi",
+     "pages": 288,
+     "coverID": 8351858
+    }
+   ]
+  },
+  {
+   "id": "pulitzer-fiction-2018",
+   "name": "Pulitzer Prize",
+   "detail": "2018 Fiction",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Less",
+     "author": "Andrew Sean Greer",
+     "winner": true,
+     "pages": 280,
+     "coverID": 8596367
+    },
+    {
+     "title": "The Idiot",
+     "author": "Elif Batuman",
+     "pages": 432,
+     "coverID": 8054401
+    },
+    {
+     "title": "In the Distance",
+     "author": "Hernan Diaz",
+     "pages": 256,
+     "coverID": 8757651
+    }
+   ]
+  },
+  {
+   "id": "hugo-novel-2018",
+   "name": "Hugo Award",
+   "detail": "2018 Best Novel",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Stone Sky",
+     "author": "N. K. Jemisin",
+     "winner": true,
+     "pages": 456,
+     "coverID": 8191910
+    },
+    {
+     "title": "The Collapsing Empire",
+     "author": "John Scalzi",
+     "pages": 336,
+     "coverID": 8443364
+    },
+    {
+     "title": "New York 2140",
+     "author": "Kim Stanley Robinson",
+     "pages": 656,
+     "coverID": 8595447
+    },
+    {
+     "title": "Provenance",
+     "author": "Ann Leckie",
+     "pages": 464,
+     "coverID": 8316894
+    },
+    {
+     "title": "Raven Stratagem",
+     "author": "Yoon Ha Lee",
+     "pages": 201,
+     "coverID": 8424165
+    },
+    {
+     "title": "Six Wakes",
+     "author": "Mur Lafferty",
+     "pages": 391,
+     "coverID": 10496797
+    }
+   ]
+  },
+  {
+   "id": "nebula-novel-2018",
+   "name": "Nebula Award",
+   "detail": "2018 novels",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Stone Sky",
+     "author": "N. K. Jemisin",
+     "winner": true,
+     "pages": 456,
+     "coverID": 8191910
+    },
+    {
+     "title": "Amberlough",
+     "author": "Lara Elena Donnelly",
+     "pages": 399,
+     "coverID": 10315785
+    },
+    {
+     "title": "Spoonbenders",
+     "author": "Daryl Gregory",
+     "pages": 408,
+     "coverID": 8857155
+    },
+    {
+     "title": "Jade City",
+     "author": "Fonda Lee",
+     "pages": 512,
+     "coverID": 10401388
+    },
+    {
+     "title": "Six Wakes",
+     "author": "Mur Lafferty",
+     "pages": 391,
+     "coverID": 10496797
+    },
+    {
+     "title": "Autonomous",
+     "author": "Annalee Newitz",
+     "pages": 300,
+     "coverID": 8452721
+    }
+   ]
+  },
+  {
+   "id": "booker-2017",
+   "name": "Booker Prize",
+   "detail": "2017 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Lincoln in the Bardo",
+     "author": "George Saunders",
+     "winner": true,
+     "pages": 411,
+     "coverID": 7909378
+    },
+    {
+     "title": "4 3 2 1",
+     "author": "Paul Auster",
+     "pages": 960,
+     "coverID": 11590699
+    },
+    {
+     "title": "History of Wolves",
+     "author": "Emily Fridlund",
+     "pages": 292,
+     "coverID": 10304905
+    },
+    {
+     "title": "Exit West",
+     "author": "Mohsin Hamid",
+     "pages": 231,
+     "coverID": 7909066
+    },
+    {
+     "title": "Elmet",
+     "author": "Fiona Mozley",
+     "pages": 312,
+     "coverID": 8866684
+    },
+    {
+     "title": "Autumn",
+     "author": "Ali Smith",
+     "pages": 240,
+     "coverID": 8846298
+    }
+   ]
+  },
+  {
+   "id": "womens-prize-2017",
+   "name": "Women’s Prize",
+   "detail": "2017 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Power",
+     "author": "Naomi Alderman",
+     "winner": true,
+     "pages": 352,
+     "coverID": 7892681
+    },
+    {
+     "title": "Stay with Me",
+     "author": "Ayọbámi Adébáyọ",
+     "pages": 304,
+     "coverID": 10250668
+    },
+    {
+     "title": "The Dark Circle",
+     "author": "Linda Grant",
+     "pages": 310
+    },
+    {
+     "title": "The Sport of Kings",
+     "author": "C. E. Morgan",
+     "pages": 560,
+     "coverID": 8885047
+    },
+    {
+     "title": "First Love",
+     "author": "Gwendoline Riley",
+     "pages": 166,
+     "coverID": 14466643
+    },
+    {
+     "title": "Do Not Say We Have Nothing",
+     "author": "Madeleine Thien",
+     "pages": 480,
+     "coverID": 9793371
+    }
+   ]
+  },
+  {
+   "id": "international-booker-2017",
+   "name": "International Booker",
+   "detail": "2017 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "A Horse Walks into a Bar",
+     "author": "David Grossman",
+     "winner": true,
+     "pages": 201,
+     "coverID": 8871646
+    },
+    {
+     "title": "Compass",
+     "author": "Mathias Énard",
+     "pages": 447,
+     "coverID": 14453135
+    },
+    {
+     "title": "The Unseen",
+     "author": "Roy Jacobsen",
+     "pages": 300
+    },
+    {
+     "title": "Mirror, Shoulder, Signal",
+     "author": "Dorthe Nors",
+     "pages": 192,
+     "coverID": 8241384
+    },
+    {
+     "title": "Judas",
+     "author": "Amos Oz",
+     "pages": 314,
+     "coverID": 8861795
+    },
+    {
+     "title": "Fever Dream",
+     "author": "Samanta Schweblin",
+     "pages": 144,
+     "coverID": 7395966
+    }
+   ]
+  },
+  {
+   "id": "pulitzer-fiction-2017",
+   "name": "Pulitzer Prize",
+   "detail": "2017 Fiction",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Underground Railroad",
+     "author": "Colson Whitehead",
+     "winner": true,
+     "pages": 378,
+     "coverID": 7899016
+    },
+    {
+     "title": "Imagine Me Gone",
+     "author": "Adam Haslett",
+     "pages": 368,
+     "coverID": 7435471
+    },
+    {
+     "title": "The Sport of Kings",
+     "author": "C. E. Morgan",
+     "pages": 560,
+     "coverID": 8885047
+    }
+   ]
+  },
+  {
+   "id": "hugo-novel-2017",
+   "name": "Hugo Award",
+   "detail": "2017 Best Novel",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Obelisk Gate",
+     "author": "N. K. Jemisin",
+     "winner": true,
+     "pages": 448,
+     "coverID": 8138324
+    },
+    {
+     "title": "All the Birds in the Sky",
+     "author": "Charlie Jane Anders",
+     "pages": 351,
+     "coverID": 7435137
+    },
+    {
+     "title": "A Closed and Common Orbit",
+     "author": "Becky Chambers",
+     "pages": 416,
+     "coverID": 8211950
+    },
+    {
+     "title": "Death’s End",
+     "author": "Cixin Liu",
+     "pages": 726,
+     "coverID": 7893958
+    },
+    {
+     "title": "Ninefox Gambit",
+     "author": "Yoon Ha Lee",
+     "pages": 343,
+     "coverID": 13354287
+    },
+    {
+     "title": "Too Like the Lightning",
+     "author": "Ada Palmer",
+     "pages": 448,
+     "coverID": 8600692
+    }
+   ]
+  },
+  {
+   "id": "nebula-novel-2017",
+   "name": "Nebula Award",
+   "detail": "2017 novels",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "All the Birds in the Sky",
+     "author": "Charlie Jane Anders",
+     "winner": true,
+     "pages": 351,
+     "coverID": 7435137
+    },
+    {
+     "title": "Borderline",
+     "author": "Mishell Baker",
+     "pages": 400,
+     "coverID": 8595891
+    },
+    {
+     "title": "The Obelisk Gate",
+     "author": "N. K. Jemisin",
+     "pages": 448,
+     "coverID": 8138324
+    },
+    {
+     "title": "Ninefox Gambit",
+     "author": "Yoon Ha Lee",
+     "pages": 343,
+     "coverID": 13354287
+    },
+    {
+     "title": "Everfair",
+     "author": "Nisi Shawl",
+     "pages": 383,
+     "coverID": 8757185
+    }
+   ]
+  },
+  {
+   "id": "booker-2016",
+   "name": "Booker Prize",
+   "detail": "2016 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Sellout",
+     "author": "Paul Beatty",
+     "winner": true,
+     "pages": 304,
+     "coverID": 7897222
+    },
+    {
+     "title": "Hot Milk",
+     "author": "Deborah Levy",
+     "pages": 232,
+     "coverID": 12618160
+    },
+    {
+     "title": "His Bloody Project",
+     "author": "Graeme Macrae Burnet",
+     "pages": 288,
+     "coverID": 9436967
+    },
+    {
+     "title": "Eileen",
+     "author": "Ottessa Moshfegh",
+     "pages": 272,
+     "coverID": 7901818
+    },
+    {
+     "title": "All That Man Is",
+     "author": "David Szalay",
+     "pages": 432,
+     "coverID": 10192968
+    },
+    {
+     "title": "Do Not Say We Have Nothing",
+     "author": "Madeleine Thien",
+     "pages": 480,
+     "coverID": 9793371
+    }
+   ]
+  },
+  {
+   "id": "womens-prize-2016",
+   "name": "Women’s Prize",
+   "detail": "2016 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Glorious Heresies",
+     "author": "Lisa McInerney",
+     "winner": true,
+     "pages": 379,
+     "coverID": 10200439
+    },
+    {
+     "title": "Ruby",
+     "author": "Cynthia Bond",
+     "pages": 396,
+     "coverID": 10160663
+    },
+    {
+     "title": "The Green Road",
+     "author": "Anne Enright",
+     "pages": 315,
+     "coverID": 7901813
+    },
+    {
+     "title": "The Portable Veblen",
+     "author": "Elizabeth McKenzie",
+     "pages": 430,
+     "coverID": 8535809
+    },
+    {
+     "title": "The Improbability of Love",
+     "author": "Hannah Rothschild",
+     "pages": 479,
+     "coverID": 8469903
+    },
+    {
+     "title": "A Little Life",
+     "author": "Hanya Yanagihara",
+     "pages": 752,
+     "coverID": 12065783
+    }
+   ]
+  },
+  {
+   "id": "international-booker-2016",
+   "name": "International Booker",
+   "detail": "2016 shortlist",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Vegetarian",
+     "author": "Han Kang",
+     "winner": true,
+     "pages": 192,
+     "coverID": 7412625
+    },
+    {
+     "title": "A General Theory of Oblivion",
+     "author": "José Eduardo Agualusa",
+     "pages": 240,
+     "coverID": 10210364
+    },
+    {
+     "title": "The Story of the Lost Child",
+     "author": "Elena Ferrante",
+     "pages": 544,
+     "coverID": 7376568
+    },
+    {
+     "title": "The Four Books",
+     "author": "Yan Lianke",
+     "pages": 338,
+     "coverID": 11295617
+    },
+    {
+     "title": "A Strangeness in My Mind",
+     "author": "Orhan Pamuk",
+     "pages": 612,
+     "coverID": 8113416
+    },
+    {
+     "title": "A Whole Life",
+     "author": "Robert Seethaler",
+     "pages": 160,
+     "coverID": 9349009
+    }
+   ]
+  },
+  {
+   "id": "pulitzer-fiction-2016",
+   "name": "Pulitzer Prize",
+   "detail": "2016 Fiction",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Sympathizer",
+     "author": "Viet Thanh Nguyen",
+     "winner": true,
+     "pages": 391,
+     "coverID": 7913176
+    },
+    {
+     "title": "Get in Trouble",
+     "author": "Kelly Link",
+     "pages": 352,
+     "coverID": 10305009
+    },
+    {
+     "title": "Maud’s Line",
+     "author": "Margaret Verble",
+     "pages": 299,
+     "coverID": 11295655
+    }
+   ]
+  },
+  {
+   "id": "hugo-novel-2016",
+   "name": "Hugo Award",
+   "detail": "2016 Best Novel",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "The Fifth Season",
+     "author": "N. K. Jemisin",
+     "winner": true,
+     "pages": 496,
+     "coverID": 8133598
+    },
+    {
+     "title": "Ancillary Mercy",
+     "author": "Ann Leckie",
+     "pages": 360,
+     "coverID": 7436540
+    },
+    {
+     "title": "The Aeronaut’s Windlass",
+     "author": "Jim Butcher",
+     "pages": 630,
+     "coverID": 8197336
+    },
+    {
+     "title": "Seveneves",
+     "author": "Neal Stephenson",
+     "pages": 861,
+     "coverID": 9295719
+    },
+    {
+     "title": "Uprooted",
+     "author": "Naomi Novik",
+     "pages": 438,
+     "coverID": 8539161
+    }
+   ]
+  },
+  {
+   "id": "nebula-novel-2016",
+   "name": "Nebula Award",
+   "detail": "2016 novels",
+   "kind": "prize",
+   "books": [
+    {
+     "title": "Uprooted",
+     "author": "Naomi Novik",
+     "winner": true,
+     "pages": 438,
+     "coverID": 8539161
+    },
+    {
+     "title": "Ancillary Mercy",
+     "author": "Ann Leckie",
+     "pages": 360,
+     "coverID": 7436540
+    },
+    {
+     "title": "Barsk: The Elephants’ Graveyard",
+     "author": "Lawrence M. Schoen",
+     "pages": 384,
+     "coverID": 10042954
+    },
+    {
+     "title": "The Fifth Season",
+     "author": "N. K. Jemisin",
+     "pages": 496,
+     "coverID": 8133598
+    },
+    {
+     "title": "The Grace of Kings",
+     "author": "Ken Liu",
+     "pages": 640,
+     "coverID": 8624121
+    },
+    {
+     "title": "Raising Caine",
+     "author": "Charles E. Gannon",
+     "pages": 560,
+     "coverID": 8972770
+    },
+    {
+     "title": "Updraft",
+     "author": "Fran Wilde",
+     "pages": 364,
+     "coverID": 10349660
     }
    ]
   }
